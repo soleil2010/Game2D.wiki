@@ -1,4 +1,4 @@
-# Concept du jeu
+# Concept du jeu (début)
 
 Jeu de plateforme, nous avons un personnage et son but est de conquérir un donjon sous-terrain.
 
