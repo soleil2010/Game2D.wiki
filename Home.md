@@ -14,3 +14,7 @@ Le donjon possède plusieurs chemins:
 * le chemin sûre ( moins de dangers mais plus long )
 
 **Dans un futur lointain** les niveaux pourront être généré aléatoirement.
+
+# UML
+
+![UML picture](https://ibb.co/W01CgZh)
