@@ -17,4 +17,26 @@ Le donjon possède plusieurs chemins:
 
 # UML
 
-![UML picture](https://i.ibb.co/xYQZJWk/uml.png)
+Le jeu sera constitué de plusieurs monstres et d'un joueur.
+
+**Le joueur**
+* Peut bouger
+* Peut s'accroupir
+* Peut sauter
+* Peut attaquer
+* Peut manger
+* Peut boire
+* Peut ramasser
+* Peut lancer
+
+
+**L'ennemi**
+* Peut bouger
+* Peut sauter
+* Peut fuir
+* Peut attaquer
+* Peut manger
+* Peut ramasser
+* Peut lancer
+
+![UML picture](https://i.ibb.co/Rv7H8ms/uml.png)
