@@ -4,7 +4,7 @@ Jeu de plateforme, nous avons un personnage et son but est de conquérir un donj
 
 Nous avons dans un niveau des ennemi plus ou moins difficile en fonction de l'étage du donjon.
 
-Des pièces cachée:
+Des pièces cachées:
 * salle avec un boss, en le battant les mobs de l'étage disparaissent.
 * salle au trésor, nous offres de l'équipement ramassé par les montres ( généralement puissants pour l'étage )
 
