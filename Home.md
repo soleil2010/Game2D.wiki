@@ -17,4 +17,4 @@ Le donjon possède plusieurs chemins:
 
 # UML
 
-![UML picture](https://ibb.co/W01CgZh)
+![UML picture](https://i.ibb.co/xYQZJWk/uml.png)
