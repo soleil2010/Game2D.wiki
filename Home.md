@@ -17,7 +17,7 @@ Le donjon possède plusieurs chemins:
 
 # UML
 
-Le jeu sera constitué de plusieurs monstres et d'un joueur.
+Le jeu sera constitué d'ennemis et d'un joueur.
 
 **Le joueur**
 * Peut bouger
