@@ -2,7 +2,7 @@
 
 Jeu de plateforme, nous avons un personnage et son but est de conquérir un donjon sous-terrain.
 
-Nous avons dans un niveau des ennemi plus ou moins difficile en fonction de l'étage du donjon.
+Nous avons dans un niveau des ennemis plus ou moins difficiles en fonction de l'étage du donjon.
 
 Des pièces cachées:
 * salle avec un boss, en le battant les mobs de l'étage disparaissent.
