@@ -39,4 +39,4 @@ Le jeu sera constitué d'ennemis et d'un joueur.
 * Peut ramasser
 * Peut lancer
 
-![UML picture](https://i.ibb.co/9gHBMK1/uml.png)
+![UML picture](https://i.ibb.co/Xz7zfpj/UML.png)
