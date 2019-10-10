@@ -43,4 +43,4 @@ Le jeu sera constitué d'ennemis et d'un joueur.
 
 # Use Cases
 
-![Uses cases](https://docs.google.com/document/d/1D2zsduU3CvnEI6qG7OejubWgQTZ-UEDeMILTpiGklCw/edit?usp=sharing)
+[Uses cases](https://docs.google.com/document/d/1D2zsduU3CvnEI6qG7OejubWgQTZ-UEDeMILTpiGklCw/edit?usp=sharing)
