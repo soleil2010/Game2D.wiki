@@ -40,3 +40,7 @@ Le jeu sera constitué d'ennemis et d'un joueur.
 * Peut lancer
 
 ![UML picture](https://i.ibb.co/Xz7zfpj/UML.png)
+
+# Use Cases
+
+![Uses cases](https://docs.google.com/document/d/1D2zsduU3CvnEI6qG7OejubWgQTZ-UEDeMILTpiGklCw/edit?usp=sharing)
