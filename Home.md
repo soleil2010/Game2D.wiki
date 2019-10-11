@@ -39,8 +39,8 @@ Le jeu sera constitué d'ennemis et d'un joueur.
 * Peut ramasser
 * Peut lancer
 
-![UML picture](https://i.ibb.co/Xz7zfpj/UML.png)
+![UML picture](https://i.ibb.co/02V6Bzv/UML.png)
 
-# Use Cases
+# Uses Cases
 
 [Uses cases](https://docs.google.com/document/d/1D2zsduU3CvnEI6qG7OejubWgQTZ-UEDeMILTpiGklCw/edit?usp=sharing)
