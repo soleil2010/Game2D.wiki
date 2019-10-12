@@ -36,6 +36,7 @@ Le jeu sera constitué de plusieurs types d'objets qui eux auront différents ty
 
 Certains objets auront un certain type d'effets.
 Actuellement, il n'est possible que d'avoir des effets de régénération.
+
 [Lien de l'image](https://i.ibb.co/3f8wcK1/Effects-of-objects.png), pour une meilleure qualité de lecture
 ![UML effets](https://i.ibb.co/3f8wcK1/Effects-of-objects.png)
 
