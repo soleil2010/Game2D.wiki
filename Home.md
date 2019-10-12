@@ -17,10 +17,24 @@ Le donjon possède plusieurs chemins:
 
 # UML
 
+## Les différents rôles
+
 Le jeu sera constitué d'ennemis et d'un joueur.
 Ils héritent tous de Character.
 
-![UML picture](https://i.ibb.co/02V6Bzv/UML.png)
+![UML rôles](https://i.ibb.co/3TdZn7j/Roles.png)
+
+## Les objets
+
+Le jeu sera constitué de plusieurs types d'objets qui eux auront différents type d'effets
+
+![UML objets]()
+
+## Les effets
+
+Certains objets auront un certain type d'effets.
+Actuellement, il n'est possible que d'avoir des effets de régénération.
+![UML effets](https://i.ibb.co/QC3GvG0/Effects-of-objects.png)
 
 # Uses Cases
 
