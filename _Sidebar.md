@@ -1,3 +1,5 @@
 ### [Concept du jeu](https://github.com/soleil2010/Unity2D/wiki)
 ### [UML](https://github.com/soleil2010/Unity2D/wiki#uml)
 ### [Use cases](https://github.com/soleil2010/Game2D/wiki#use-cases)
+#### [les rôles](https://github.com/soleil2010/Game2D/wiki#les-diff%C3%A9rents-r%C3%B4les)
+#### [les effets](https://github.com/soleil2010/Game2D/wiki#les-effets)
