@@ -22,7 +22,7 @@ Le donjon possède plusieurs chemins:
 Le jeu sera constitué d'ennemis et d'un joueur.
 Ils héritent tous de Character.
 
-[Lien de l'image]https://ibb.co/zSKHNWR), pour une meilleure qualité de lecture
+[Lien de l'image](https://ibb.co/zSKHNWR), pour une meilleure qualité de lecture
 ![UML rôles](https://i.ibb.co/j4vp6T7/Roles.png)
 
 ## Les objets
