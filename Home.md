@@ -22,18 +22,21 @@ Le donjon possède plusieurs chemins:
 Le jeu sera constitué d'ennemis et d'un joueur.
 Ils héritent tous de Character.
 
+[Lien de l'image](https://i.ibb.co/j4vp6T7/Roles.png), pour une meilleure qualité de lecture
 ![UML rôles](https://i.ibb.co/j4vp6T7/Roles.png)
 
 ## Les objets
 
 Le jeu sera constitué de plusieurs types d'objets qui eux auront différents type d'effets
 
+[Lien de l'image](), pour une meilleure qualité de lecture
 ![UML objets]()
 
 ## Les effets
 
 Certains objets auront un certain type d'effets.
 Actuellement, il n'est possible que d'avoir des effets de régénération.
+[Lien de l'image](https://i.ibb.co/3f8wcK1/Effects-of-objects.png), pour une meilleure qualité de lecture
 ![UML effets](https://i.ibb.co/3f8wcK1/Effects-of-objects.png)
 
 # Uses Cases
