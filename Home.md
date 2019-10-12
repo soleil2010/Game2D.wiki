@@ -29,7 +29,8 @@ Ils héritent tous de Character.
 
 Le jeu sera constitué de plusieurs types d'objets qui eux auront différents type d'effets
 
-[Lien de l'image](#), pour une meilleure qualité de lecture
+[Lien de l'image](#les-objets), pour une meilleure qualité de lecture
+
 ![UML objets]()
 
 ## Les effets
