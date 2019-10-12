@@ -1,6 +1,6 @@
 # Concept du jeu (début)
 
-Jeu de plateforme, nous avons un personnage et son but est de conquérir un donjon sous-terrain.
+Jeu de plateforme et rpg, nous avons un personnage et son but est de conquérir un donjon sous-terrain.
 
 Nous avons dans un niveau des ennemis plus ou moins difficiles en fonction de l'étage du donjon.
 
