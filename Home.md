@@ -44,3 +44,11 @@ Actuellement, il n'est possible que d'avoir des effets de régénération.
 # Uses Cases
 
 [Uses cases](https://docs.google.com/document/d/1D2zsduU3CvnEI6qG7OejubWgQTZ-UEDeMILTpiGklCw/edit?usp=sharing)
+
+# 1er objectif (Release 1.0)
+
+1. faire un sprite qui bouge (que la base)
+2. faire un character qui hérite de sprite et qui peut sauter en plus des actions de sprite
+3. faire des plateformes
+4. faire une classe pour les plateformes
+6. réussir à faire une interraction entre les plateformes et notre joueur
