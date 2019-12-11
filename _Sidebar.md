@@ -3,4 +3,4 @@
 ### - [les rôles](https://github.com/soleil2010/Game2D/wiki#les-diff%C3%A9rents-r%C3%B4les)
 ### - [les objets](https://github.com/soleil2010/Game2D/wiki#les-objets)
 ### - [les effets](https://github.com/soleil2010/Game2D/wiki#les-effets)
-### [Use cases](https://github.com/soleil2010/Game2D/wiki#use-cases)
+### [Use cases](https://github.com/soleil2010/Game2D/wiki#uses-cases)
