@@ -54,3 +54,8 @@ Actuellement, il n'est possible que d'avoir des effets de régénération.
 3. faire des plateformes
 4. faire une classe pour les plateformes
 6. réussir à faire une interraction entre les plateformes et notre joueur
+
+## 2ème objectif (Release 1.1)
+
+1. Appliquer la formule d’accélération de newton à la gravité.
+2. Créer un "vrai" sol
