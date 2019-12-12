@@ -47,7 +47,7 @@ Actuellement, il n'est possible que d'avoir des effets de régénération.
 
 # Objectifs
 
-## 1er objectif (Release 1.0)
+## 1er objectif (Release 1.0) `end : 12.12.2019` [commit](https://github.com/soleil2010/Game2D/commit/420d4b59efdd60942e5e9c188269afeb7769603c)
 
 1. faire un sprite qui bouge (que la base)
 2. faire un character qui hérite de sprite et qui peut sauter en plus des actions de sprite
@@ -59,3 +59,4 @@ Actuellement, il n'est possible que d'avoir des effets de régénération.
 
 1. Appliquer la formule d’accélération de newton à la gravité.
 2. Créer un "vrai" sol
+
