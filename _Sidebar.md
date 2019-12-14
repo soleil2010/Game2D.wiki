@@ -7,4 +7,4 @@
 ### Objectifs
 ###  - [N° 01](https://github.com/soleil2010/Game2D/wiki#1er-objectif-release-10)
 ###  - [N° 02](https://github.com/soleil2010/Game2D/wiki#2%C3%A8me-objectif-release-11)
-###  - [N° 02](https://github.com/soleil2010/Game2D/wiki#3%C3%A8me-objectif-release-12)
+###  - [N° 03](https://github.com/soleil2010/Game2D/wiki#3%C3%A8me-objectif-release-12)
