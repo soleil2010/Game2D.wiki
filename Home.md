@@ -61,3 +61,12 @@ Actuellement, il n'est possible que d'avoir des effets de régénération.
 1. Appliquer la formule d’accélération de newton à la gravité.
 2. Créer un "vrai" sol
 
+## 3ème objectif (Release 1.2)
+
+faire un éditeur de map
+
+1. Pouvoir placer sur le jeu des tiles
+2. Définir si c'est un décor, un élément avec le quel on peut interagir ou si c'est un sol / plafond
+3. Sauvegarder ce décor et pouvoir le ré-afficher
+
+
